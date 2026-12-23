@@ -1,0 +1,6 @@
+{
+  "name": "Nepal Job Center",
+  "description": "Private sector job recruitment platform for Nepal connecting private job seekers, verified employers, and administrators across all 7 provinces and 77 districts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
